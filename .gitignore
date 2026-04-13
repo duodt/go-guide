@@ -1,0 +1,16 @@
+# Binaries
+app
+*.exe
+
+# Logs
+*.log
+
+# Env files
+.env
+.env.*
+
+# Mac junk
+.DS_Store
+
+# Temp
+tmp/
