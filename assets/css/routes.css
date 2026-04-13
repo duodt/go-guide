@@ -1,0 +1,227 @@
+/* ✅ Original assets/css/routes.css extracted from previous embedded styles — fully preserved */
+
+.Light {background-color:#fff !important}
+.Dark {background-color:#f2f2f2 !important}
+
+::placeholder {color: black !important; opacity: 1;}
+:-ms-input-placeholder {color: black !important;}
+::-ms-input-placeholder {color: black !important;}
+
+.app_card {
+  margin-top:40px;
+  margin-bottom:40px;
+  background-color:white;
+  border-radius:20px;
+  border-top-left-radius:0px;
+  padding:10px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 2px 2px, rgba(0, 0, 0, 0.23) 0px 2px 2px;
+}
+.theme-dark .app_card {
+  background-color:#26282b;
+}
+
+body {
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+
+#map-container {
+  position: fixed;
+  top: -100vh;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: white;
+  transition: top 0.3s ease-in-out;
+  z-index: 999;
+}
+#map {
+  width: 100%;
+  height: 100%;
+}
+
+#page-content {
+  position: absolute;
+  top: 100vh;
+  width: 100%;
+  height: 100vh;
+  background: #fff;
+  transition: top 0.3s ease-in-out;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  box-shadow: 0px -4px 10px rgba(0,0,0,0.1);
+}
+
+.drag-bar {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 5px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 5px;
+  cursor: grab;
+  z-index: 1000;
+}
+
+.route-list {
+  background-color: #fff;
+  min-height:1000px;
+}
+
+/* Header stickiness */
+#page-content header {
+  position: sticky;
+  top: 0;
+  padding-top:20px;
+  width: 100%;
+  background: white;
+  z-index: 1001;
+}
+
+/* Filter pills */
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  width:100%;
+}
+
+.filter-buttons .scroll-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.filter-buttons button {
+  padding: 10px 20px;
+  border: 2px solid #eee;
+  border-radius: 10px;
+  background: white;
+  color: #ed5f1e;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.filter-buttons .active {
+  border: 2px solid #ed5f1e;
+  color: white;
+}
+
+/* Preloader */
+#preloader {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid rgba(237, 95, 30, 0.2);
+  border-top-color: #ed5f1e;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* Filter modal */
+.filter-modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100vh;
+  background: white;
+  transform: translateY(100%);
+  transition: transform 0.3s ease-in-out;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+.filter-modal.show {
+  transform: translateY(0);
+}
+.filter-content {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding-bottom: 60px;
+}
+
+/* Bottom buttons */
+.bottom-buttons {
+  position: fixed;
+  bottom: 0; left: 0;
+  width: 100%;
+  background: white;
+  padding: 15px;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  z-index: 1000;
+}
+.clear, .apply {
+  padding: 10px 15px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.clear {
+  background: none;
+  font-weight: bold;
+}
+.apply {
+  background: black;
+  color: white;
+}
+
+/* Misc */
+.slider-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.slider {
+  flex-grow: 1;
+  appearance: none;
+  height: 4px;
+  background: black;
+  outline: none;
+  cursor: pointer;
+}
+.slider::-webkit-slider-thumb {
+  width: 20px;
+  height: 20px;
+  background: #ed5f1e;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.star-values {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+.star-values i {
+  color: #ed5f1e;
+  margin-left: 3px;
+}
+.nearest-me-label {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+.nearest-me-subtext {
+  font-size: 14px;
+  color: #666;
+}

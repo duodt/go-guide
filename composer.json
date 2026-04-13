@@ -1,0 +1,6 @@
+{
+    "require": {
+        "ballen/distical": "^3.1",
+        "twilio/sdk": "^8.0"
+    }
+}
